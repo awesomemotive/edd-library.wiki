@@ -23,3 +23,6 @@ At this time, there are some templates which might need edits. They are as follo
 
 ## Content changes
 At this time, the only page with real content which could use updating is the home page which is the `index.html` file in the root directory. Besides that, there are the actual snippets which can also be edited by finding the category folder (which will be prefixed with "_") and then editing the appropriate HTML file within that. Do not edit anything in the `_site` directory.
+
+Here is a picture of what the local file structure should look like:
+![jekyll files](https://cldup.com/IiGHb1Zdrd-3000x3000.png)
