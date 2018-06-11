@@ -1,0 +1,1 @@
+This is the place for learning about the Easy Digital Downloads snippet library. How it works and how to contribute are covered here. The actual library can be accessed [here](https://library.easydigitaldownloads.com).
